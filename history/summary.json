@@ -16,7 +16,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-09": 485,
+      "2026-12-10": 700,
+      "2026-12-09": 1440,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
@@ -379,8 +380,7 @@
       "2025-12-14": 1440,
       "2025-12-13": 1440,
       "2025-12-12": 1440,
-      "2025-12-11": 1440,
-      "2025-12-10": 1440
+      "2025-12-11": 1440
     }
   },
   {
@@ -389,11 +389,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/speedtest.extendvno.centurylink.com.ico",
     "slug": "speedtest-satellite-services",
     "status": "down",
-    "uptime": "81.03%",
+    "uptime": "80.98%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "13.79%",
+    "uptimeYear": "13.48%",
     "time": 463,
     "timeDay": 0,
     "timeWeek": 0,
@@ -401,7 +401,8 @@
     "timeYear": 403,
     "dailyMinutesDown": {
       "2026-01-26": 48,
-      "2026-12-09": 485,
+      "2026-12-10": 700,
+      "2026-12-09": 1440,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
@@ -730,11 +731,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 463,
-    "timeDay": 162,
-    "timeWeek": 364,
-    "timeMonth": 441,
-    "timeYear": 453,
+    "time": 464,
+    "timeDay": 543,
+    "timeWeek": 368,
+    "timeMonth": 451,
+    "timeYear": 454,
     "dailyMinutesDown": {
       "2026-06-10": 23,
       "2026-06-09": 11
@@ -752,9 +753,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.87%",
     "time": 543,
-    "timeDay": 452,
-    "timeWeek": 442,
-    "timeMonth": 487,
+    "timeDay": 721,
+    "timeWeek": 475,
+    "timeMonth": 495,
     "timeYear": 522,
     "dailyMinutesDown": {
       "2026-01-08": 21,
@@ -776,9 +777,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.89%",
     "time": 629,
-    "timeDay": 981,
-    "timeWeek": 1054,
-    "timeMonth": 1030,
+    "timeDay": 394,
+    "timeWeek": 990,
+    "timeMonth": 1010,
     "timeYear": 728,
     "dailyMinutesDown": {
       "2026-06-24": 140,
