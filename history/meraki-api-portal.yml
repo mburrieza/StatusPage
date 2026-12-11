@@ -1,7 +1,7 @@
 url: https://api.meraki.com/api/v1/organizations/635570497412663863/apiRequests/overview
 status: up
 code: 200
-responseTime: 721
-lastUpdated: 2026-12-10T11:09:54.463Z
+responseTime: 401
+lastUpdated: 2026-12-11T11:57:48.297Z
 startTime: 2022-02-23T00:00:26.000Z
 generator: Upptime <https://github.com/upptime/upptime>
