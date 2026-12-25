@@ -16,7 +16,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-24": 228,
+      "2026-12-25": 212,
+      "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -379,8 +380,7 @@
       "2025-12-29": 1440,
       "2025-12-28": 1440,
       "2025-12-27": 1440,
-      "2025-12-26": 1440,
-      "2025-12-25": 1440
+      "2025-12-26": 1440
     }
   },
   {
@@ -389,11 +389,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/speedtest.extendvno.centurylink.com.ico",
     "slug": "speedtest-satellite-services",
     "status": "down",
-    "uptime": "80.35%",
+    "uptime": "80.31%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "9.73%",
+    "uptimeYear": "9.46%",
     "time": 408,
     "timeDay": 0,
     "timeWeek": 0,
@@ -401,7 +401,8 @@
     "timeYear": 393,
     "dailyMinutesDown": {
       "2026-01-26": 48,
-      "2026-12-24": 228,
+      "2026-12-25": 212,
+      "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -746,9 +747,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 462,
-    "timeDay": 474,
-    "timeWeek": 438,
-    "timeMonth": 416,
+    "timeDay": 350,
+    "timeWeek": 434,
+    "timeMonth": 418,
     "timeYear": 451,
     "dailyMinutesDown": {
       "2026-06-10": 23,
@@ -767,10 +768,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.87%",
     "time": 538,
-    "timeDay": 571,
-    "timeWeek": 530,
-    "timeMonth": 505,
-    "timeYear": 519,
+    "timeDay": 674,
+    "timeWeek": 488,
+    "timeMonth": 515,
+    "timeYear": 520,
     "dailyMinutesDown": {
       "2026-01-08": 21,
       "2026-06-24": 284,
@@ -790,11 +791,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.89%",
-    "time": 646,
-    "timeDay": 756,
-    "timeWeek": 979,
-    "timeMonth": 975,
-    "timeYear": 750,
+    "time": 648,
+    "timeDay": 1161,
+    "timeWeek": 1018,
+    "timeMonth": 995,
+    "timeYear": 753,
     "dailyMinutesDown": {
       "2026-06-24": 140,
       "2026-11-03": 420
